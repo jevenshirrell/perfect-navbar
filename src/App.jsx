@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Navbar from './components/Navbar/Navbar'
 import './base.css'
 
 const mainMenu = [
@@ -44,6 +45,7 @@ const mainMenu = [
   {
     id: "articles",
     label: "Articles",
+    href: "#articles",
     children: [
       { id: "about-us", label: "About Us", href: "#about-us" },
       { id: "service-refund-policy", label: "Service Refund Policy", href: "#service-refund-policy" },
@@ -57,7 +59,7 @@ function App() {
 
   return (
     <>
-      
+      <Navbar brand={{name:"Omegaquatics", logoUrl:"src/assets/basic_icon_svg.svg"}} items={mainMenu}></Navbar>
     </>
   )
 }

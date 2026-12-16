@@ -5,6 +5,7 @@
     - items (the menu array)
     - align (left, right, or center)
     - position (top, left, or right)
-    - sticky (css sticky value)
+    - sticky (css sticky, bool)
+    - layout (horizontal or vertical)
 2. App > Navbar > NavItem > SubMenu
 3. Submenu, they don't change any functionality of its parents
