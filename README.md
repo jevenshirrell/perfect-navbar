@@ -19,3 +19,7 @@
 | Open a sub menu, click the page background                   | Closes              | Closes                     |
 | Tab to a sub menu button with the keyboard only, press Enter | Opens               | Opens                      |
 | Inspect the button in DevTools: does aria-expanded change?   | Yes                 | Yes                        |
+
+# Part 4: Prove it's reuseable
+2. Changed css styles to align text with align prop
+3. They do not interfere with each other, they close regardless of where the opened one is. This is because the click is detected outside the dropdown, triggering the closing listener.

@@ -2,7 +2,7 @@ import { useState } from 'react'
 import Navbar from './components/Navbar/Navbar'
 import './base.css'
 
-const mainMenu = [
+const mainMenu1 = [
   {
     id: "corals",
     label: "Corals",
@@ -53,13 +53,35 @@ const mainMenu = [
     ]
   }
 ]
-
+const mainMenu2 = [
+  { id: "home", label: "Home", href: "#home" },
+  {
+    id: "services",
+    label: "Services",
+    children: [
+      { id: "design", label: "Graphic Design", href: "#design" },
+      { id: "music", label: "Music Production", href: "#music" },
+      { id: "games", label: "Game Development", href: "#games" }
+    ]
+  },
+  {
+    id: "work",
+    label: "Our Work",
+    children: [
+      { id: "releases", label: "Releases", href: "#releases" },
+      { id: "portfolio", label: "Portfolio", href: "#portfolio" }
+    ]
+  },
+  { id: "about", label: "About", href: "#about" },
+  { id: "contact", label: "Contact", href: "#contact" }
+]
 
 function App() {
 
   return (
     <>
-      <Navbar brand={{name:"Omegaquatics", logoUrl:"src/assets/basic_icon_svg.svg"}} items={mainMenu}></Navbar>
+      <Navbar brand={{name:"Omegaquatics", logoUrl:"src/assets/basic_icon_svg.svg"}} items={mainMenu1}></Navbar>
+      <Navbar brand={{name:"living water studios."}} items={mainMenu2} align='right' position='right' sticky={false} layout='vertical'></Navbar>
     </>
   )
 }
