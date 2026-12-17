@@ -9,3 +9,6 @@
     - layout (horizontal or vertical)
 2. App > Navbar > NavItem > SubMenu
 3. Submenu, they don't change any functionality of its parents
+
+# Part 3: Sub menus
+TODO: TABLE HERE

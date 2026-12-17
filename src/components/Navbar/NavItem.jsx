@@ -1,16 +1,9 @@
-import {useState} from 'react'
 import SubMenu from './SubMenu'
 
-const NavItem = ({label, href, children=null}) => {
-    const [open, setOpen] = useState(false)
-
-    function toggleOpen() {
-        setOpen(!open)
-    }
-
+const NavItem = ({id, label, href, children=null, open, setOpen}) => {
     return (
         <div className='navItem'>
-            <a href={href} onClick={toggleOpen}>{label}{children && `${open ? '▴' : '▾'}`}</a>
+            <a href={href} onClick={() => setOpen(open ? "" : id)}>{label}{children && `${open ? '▴' : '▾'}`}</a>
             {(children && open) && 
                 <ul>
                     {children.map(c => (
