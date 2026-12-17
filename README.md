@@ -11,4 +11,11 @@
 3. Submenu, they don't change any functionality of its parents
 
 # Part 3: Sub menus
-TODO: TABLE HERE
+|                           **Test**                           | **What I expected** | **What actually happened** |
+|:------------------------------------------------------------:|:-------------------:|:--------------------------:|
+| Click "Classes" twice                                        | Close then open     | Close then open            |
+| Open one sub menu, then open a different one                 | Closes other        | Closes other               |
+| Open a sub menu, press Escape                                | Closes              | Closes                     |
+| Open a sub menu, click the page background                   | Closes              | Closes                     |
+| Tab to a sub menu button with the keyboard only, press Enter | Opens               | Opens                      |
+| Inspect the button in DevTools: does aria-expanded change?   | Yes                 | Yes                        |

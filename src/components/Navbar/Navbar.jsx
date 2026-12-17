@@ -17,7 +17,7 @@ const Navbar = ({brand, items, align="center", position="top", sticky=true, layo
     }, []);
     
     return (
-        <header className={`align${align} pos${position} ${sticky && "sticky"} layout${layout}`}>
+        <header className={`align${align} pos${position} ${sticky ? "sticky" : ""} layout${layout}`}>
             <div className="logo">
                 {brand.logoUrl && <img src={brand.logoUrl} />}
                 <h1>{brand.name}</h1>
