@@ -4,10 +4,10 @@ import NavItem from './NavItem'
 
 const Navbar = ({brand, items, align="center", position="top", sticky=true, layout="horizontal"}) => {
   return (
-    <header className={`${align} ${position} ${sticky && "sticky"} ${layout}`}>
+    <header className={`align${align} pos${position} ${sticky && "sticky"} layout${layout}`}>
         <div className="logo">
-            {brand.logoUrl && <img src={brand.logoUrl}  />}
-            <h2>{brand.name}</h2>
+            {brand.logoUrl && <img src={brand.logoUrl} />}
+            <h1>{brand.name}</h1>
         </div>
         <nav>
             {items.map(i => (

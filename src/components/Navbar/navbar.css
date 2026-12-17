@@ -1,3 +1,131 @@
+@import '../../index.css';
+
+/* defaults */
 header {
-    
+    display: flex;
+    gap: var(--space-md);
+    background-color: var(--card);
+    padding: var(--space-md);
+}
+nav {
+    display: flex;
+    gap: var(--space-sm);
+    font-size: var(--text-lg);
+}
+nav a {
+    text-decoration: none;
+    color: var(--text);
+}
+nav ul {
+    margin: 0;
+    position:absolute;
+    list-style: none;
+    padding: var(--space-sm);
+    background-color: var(--panel);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    border-radius: var(--radius-md);
+    top: 100%;
+}
+nav .navItem {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+.logo img {
+    width: calc(var(--text-4xl) * 1.618);
+}
+.logo h1 {
+    font-size: var(--text-4xl);
+    color: var(--accent1);
+}
+/* align styles */
+header.aligncenter {
+    justify-content: space-between;
+}
+header.alignleft {
+    justify-content: start;
+}
+header.alignright {
+    justify-content: end;
+}
+header.postop.alignright .logo {
+    order: 2;
+}
+header:is(.posleft, .posright).alignright nav {
+    align-items: end;
+    align-self: flex-end;
+}
+header:is(.posleft, .posright).alignright .navItem {
+    align-items: end;
+}
+header:is(.posleft, .posright).alignright nav ul {
+    text-align: right;
+}
+header:is(.posleft, .posright).alignleft nav {
+    align-items: start;
+    align-self: flex-start;
+}
+header:is(.posleft, .posright).alignleft .navItem {
+    align-items: start;
+}
+header:is(.posleft, .posright).alignleft nav ul {
+    text-align: left;
+}
+header.alignright .logo img {
+    order: 2;
+}
+/* position styles */
+header.postop {
+    height: calc(var(--header-height) + var(--space-md) * 2);
+}
+header.posleft, header.posright {
+    height: 100vh;
+    position: sticky;
+    flex-direction: column;
+    justify-content: start;
+    width: var(--sidebar-width);
+}
+header.posright {
+    justify-self: flex-end;
+}
+:is(header.posleft, header.posright) .logo img {
+    width: calc(var(--text-2xl) * 1.618);
+}
+:is(header.posleft, header.posright) .logo h1 {
+    font-size: var(--text-2xl);
+}
+:is(header.posleft, header.posright) nav {
+    flex-direction: column;
+}
+:is(header.posleft, header.posright) nav ul {
+    position: static;
+    text-align: center;
+}
+/* sticky styles */
+header.sticky {
+    position: sticky;
+}
+/* layout styles */
+header.layouthorizontal {
+    align-items: center;
+}
+header.layouthorizontal nav {
+    align-items: center;
+}
+header.postop.layoutvertical {
+    flex-direction: column;
+    align-items: center;
+    height: fit-content;
+}
+header.layoutvertical .logo {
+    flex-direction: column;
 }

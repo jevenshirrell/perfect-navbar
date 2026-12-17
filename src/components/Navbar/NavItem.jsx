@@ -11,11 +11,13 @@ const NavItem = ({label, href, children=null}) => {
     return (
         <div className='navItem'>
             <a href={href} onClick={toggleOpen}>{label}{children && `${open ? '▴' : '▾'}`}</a>
-            <ul>
-                {(children && open) && children.map(c => (
-                    <SubMenu key={c.id} {...c} />
-                ))}
-            </ul>
+            {(children && open) && 
+                <ul>
+                    {children.map(c => (
+                        <SubMenu key={c.id} {...c} />
+                    ))}
+                </ul>
+            }
         </div>
     )
 }
